@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>My Student Profile</title>
+
+</head>
+
+<body>
+
+<h1>My Student Profile</h1>
+<img src= https://images.rawpixel.com/image_png_social_square/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTA3L3dvcmxkZmFjZXNsYWJfcGhvdG9fb2ZfeW91bmdfaW5kaWFuX2dpcmxfaG9sZGluZ19zdHVkZW50X2JhY2twYV81YzlkNmU4Yy04NTNhLTQ2ZDktYmExYS0yNmIzZTI2ZDUyMGQucG5n.png width= "220" height="150">
+
+<h2>Personal Information</h2>
+
+<p><b>Name:</b> Akshaya R</p>
+
+<p><b>Course:</b> B.Sc Data Science and Artificial Intelligence</p>
+
+<p><b>College:</b> SDNB Vaishnav College</p>
+
+<p><b>Year:</b> Second Year</p>
+
+<h2>About Me</h2>
+
+<p>
+
+I am a college student interested in learning
+
+Data Science, Artificial Intelligence, web development
+
+and computer programming. I enjoy learning new
+
+technologies and improving my technical skills.
+
+</p>
+
+<h2>My Favourite Website</h2>
+
+<p>
+
+Google is my favourite website because it helps me
+
+find information and learn new things.
+
+</p>
+
+<p>
+
+Visit:
+
+<a href="https://www.google.com">Google</a>
+
+</p>
+
+</body>
+
+</html>
